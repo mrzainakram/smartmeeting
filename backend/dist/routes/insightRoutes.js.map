@@ -1,0 +1,1 @@
+{"version":3,"file":"insightRoutes.js","sourceRoot":"","sources":["../../src/routes/insightRoutes.ts"],"names":[],"mappings":";;AAAA,qCAAiC;AAEjC,MAAM,aAAa,GAAG,IAAA,gBAAM,GAAE,CAAC;AAE/B,aAAa,CAAC,GAAG,CAAC,GAAG,EAAE,CAAC,IAAI,EAAE,GAAG,EAAE,EAAE;IACnC,GAAG,CAAC,IAAI,CAAC,EAAE,QAAQ,EAAE,EAAE,EAAE,OAAO,EAAE,mCAAmC,EAAE,CAAC,CAAC;AAC3E,CAAC,CAAC,CAAC;AAEH,kBAAe,aAAa,CAAC"}
